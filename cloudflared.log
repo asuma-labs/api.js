@@ -1,0 +1,33 @@
+2026-05-17T09:44:32Z INF Starting tunnel tunnelID=f9c3727a-7013-48f2-850c-b0117e2459ed
+2026-05-17T09:44:32Z INF Version 2026.3.0 (Checksum 4a9e50e6d6d798e90fcd01933151a90bf7edd99a0a55c28ad18f2e16263a5c30)
+2026-05-17T09:44:32Z INF GOOS: linux, GOVersion: go1.24.13, GoArch: amd64
+2026-05-17T09:44:32Z INF Settings: map[token:*****]
+2026-05-17T09:44:32Z INF cloudflared will not automatically update if installed by a package manager.
+2026-05-17T09:44:32Z INF Generated Connector ID: e2a201bf-df1a-49b4-bf4b-c5b4da60e92f
+2026-05-17T09:44:38Z WRN Unable to lookup protocol percentage.
+2026-05-17T09:44:38Z INF Initial protocol quic
+2026-05-17T09:44:38Z INF ICMP proxy will use 172.18.0.29 as source for IPv4
+2026-05-17T09:44:38Z INF ICMP proxy will use fdba:17c8:6c94::1c in zone eth0 as source for IPv6
+2026-05-17T09:44:48Z ERR edge discovery: error looking up Cloudflare edge IPs: the DNS query failed error="lookup _v2-origintunneld._tcp.argotunnel.com on 127.0.0.11:53: server misbehaving" event=0
+2026-05-17T09:44:48Z ERR Please try the following things to diagnose this issue: event=0
+2026-05-17T09:44:48Z ERR   1. ensure that argotunnel.com is returning "origintunneld" service records. event=0
+2026-05-17T09:44:48Z ERR      Run your system's equivalent of: dig srv _origintunneld._tcp.argotunnel.com event=0
+2026-05-17T09:44:48Z ERR   2. ensure that your DNS resolver is not returning compressed SRV records. event=0
+2026-05-17T09:44:48Z ERR      See GitHub issue https://github.com/golang/go/issues/27546 event=0
+2026-05-17T09:44:48Z ERR      For example, you could use Cloudflare's 1.1.1.1 as your resolver: event=0
+2026-05-17T09:44:48Z ERR      https://developers.cloudflare.com/1.1.1.1/setting-up-1.1.1.1/ event=0
+2026-05-17T09:44:48Z INF ICMP proxy will use 172.18.0.29 as source for IPv4
+2026-05-17T09:44:48Z INF ICMP proxy will use fdba:17c8:6c94::1c in zone eth0 as source for IPv6
+2026-05-17T09:44:48Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-05-17T09:44:48Z ERR edge discovery: error looking up Cloudflare edge IPs: the DNS query failed error="lookup _v2-origintunneld._tcp.argotunnel.com on 127.0.0.11:53: server misbehaving" event=0
+2026-05-17T09:44:48Z ERR Please try the following things to diagnose this issue: event=0
+2026-05-17T09:44:48Z ERR   1. ensure that argotunnel.com is returning "origintunneld" service records. event=0
+2026-05-17T09:44:48Z ERR      Run your system's equivalent of: dig srv _origintunneld._tcp.argotunnel.com event=0
+2026-05-17T09:44:48Z ERR   2. ensure that your DNS resolver is not returning compressed SRV records. event=0
+2026-05-17T09:44:48Z ERR      See GitHub issue https://github.com/golang/go/issues/27546 event=0
+2026-05-17T09:44:48Z ERR      For example, you could use Cloudflare's 1.1.1.1 as your resolver: event=0
+2026-05-17T09:44:48Z ERR      https://developers.cloudflare.com/1.1.1.1/setting-up-1.1.1.1/ event=0
+2026-05-17T09:44:48Z INF Tunnel server stopped
+2026-05-17T09:44:48Z ERR Initiating shutdown error="Could not lookup srv records on _v2-origintunneld._tcp.argotunnel.com: lookup _v2-origintunneld._tcp.argotunnel.com on 127.0.0.11:53: server misbehaving"
+2026-05-17T09:44:48Z INF Metrics server stopped
+Could not lookup srv records on _v2-origintunneld._tcp.argotunnel.com: lookup _v2-origintunneld._tcp.argotunnel.com on 127.0.0.11:53: server misbehaving
